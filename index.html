@@ -1,0 +1,234 @@
+<!DOCTYPE html>
+<html lang="zh-TW">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>林昱誠 | 個人形象網站</title>
+    <script src="https://cdn.tailwindcss.com"></script>
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <style>
+        @import url('https://fonts.googleapis.com/css2?family=Noto+Sans+TC:wght@300;400;700&display=swap');
+        body {
+            font-family: 'Noto Sans TC', sans-serif;
+            scroll-behavior: smooth;
+        }
+        .glass {
+            background: rgba(255, 255, 255, 0.8);
+            backdrop-filter: blur(10px);
+            border: 1px solid rgba(255, 255, 255, 0.3);
+        }
+        .admin-panel {
+            transform: translateX(100%);
+            transition: transform 0.3s ease-in-out;
+        }
+        .admin-panel.open {
+            transform: translateX(0);
+        }
+    </style>
+</head>
+<body class="bg-gray-50 text-gray-800">
+
+    <!-- 導航欄 -->
+    <nav class="fixed w-full z-40 glass shadow-sm">
+        <div class="max-w-6xl mx-auto px-6 py-4 flex justify-between items-center">
+            <h1 id="display-brand" class="text-2xl font-bold bg-clip-text text-transparent bg-gradient-to-r from-blue-600 to-indigo-600">林昱誠</h1>
+            <div class="space-x-8 hidden md:flex font-medium">
+                <a href="#home" class="hover:text-blue-600 transition">首頁</a>
+                <a href="#about" class="hover:text-blue-600 transition">關於我</a>
+                <a href="#projects" class="hover:text-blue-600 transition">作品集</a>
+                <a href="#contact" class="hover:text-blue-600 transition">聯絡方式</a>
+            </div>
+        </div>
+    </nav>
+
+    <!-- 主視覺區 -->
+    <section id="home" class="min-h-screen flex items-center justify-center pt-20 bg-white">
+        <div class="max-w-4xl mx-auto px-6 text-center">
+            <div class="mb-8 relative inline-block">
+                <img id="display-avatar" src="https://ui-avatars.com/api/?name=昱誠&background=0D8ABC&color=fff&size=256" alt="頭像" class="w-40 h-40 rounded-full border-4 border-white shadow-xl mx-auto object-cover">
+            </div>
+            <h2 id="display-name" class="text-5xl md:text-6xl font-extrabold mb-4">林昱誠</h2>
+            <p id="display-title" class="text-xl md:text-2xl text-gray-600 mb-8">網頁開發者 / 數位創作者 / 終身學習者</p>
+            <div class="flex justify-center space-x-4">
+                <a href="#projects" class="bg-blue-600 text-white px-8 py-3 rounded-full hover:bg-blue-700 transition shadow-lg">查看作品</a>
+                <a href="#contact" class="bg-gray-800 text-white px-8 py-3 rounded-full hover:bg-gray-900 transition shadow-lg">聯繫我</a>
+            </div>
+        </div>
+    </section>
+
+    <!-- 關於我 -->
+    <section id="about" class="py-20 bg-gray-50">
+        <div class="max-w-4xl mx-auto px-6">
+            <h3 class="text-3xl font-bold mb-12 text-center underline decoration-blue-500 decoration-4 underline-offset-8">關於我</h3>
+            <div id="display-about" class="text-lg leading-relaxed text-gray-700 bg-white p-8 rounded-2xl shadow-sm border border-gray-100">
+                你好！我是林昱誠。我熱衷於透過程式碼解決問題，並致力於打造美觀且實用的數位體驗。我喜歡挑戰新技術，並將想法轉化為現實。
+            </div>
+        </div>
+    </section>
+
+    <!-- 作品集 -->
+    <section id="projects" class="py-20 bg-white">
+        <div class="max-w-6xl mx-auto px-6">
+            <h3 class="text-3xl font-bold mb-12 text-center underline decoration-blue-500 decoration-4 underline-offset-8">精選作品</h3>
+            <div id="projects-container" class="grid md:grid-cols-2 lg:grid-cols-3 gap-8">
+                <!-- 範例項目 -->
+                <div class="bg-gray-50 rounded-xl overflow-hidden shadow-sm hover:shadow-md transition">
+                    <div class="h-48 bg-gray-200 flex items-center justify-center text-gray-400">
+                        <i class="fa-solid fa-code text-5xl"></i>
+                    </div>
+                    <div class="p-6">
+                        <h4 class="font-bold text-xl mb-2">專案名稱</h4>
+                        <p class="text-gray-600 mb-4">這是一個專案的簡短描述。你可以在設定中更改這裡的內容。</p>
+                        <a href="#" class="text-blue-600 font-medium hover:underline">了解更多 →</a>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- 聯絡方式 -->
+    <section id="contact" class="py-20 bg-gray-900 text-white text-center">
+        <div class="max-w-4xl mx-auto px-6">
+            <h3 class="text-3xl font-bold mb-8">準備好合作了嗎？</h3>
+            <p class="mb-12 text-gray-400">無論是專案需求、技術交流或單純打聲招呼，都隨時歡迎聯絡我。</p>
+            <div id="display-contact-links" class="flex justify-center space-x-6 text-3xl">
+                <a href="#" class="hover:text-blue-400 transition"><i class="fa-brands fa-github"></i></a>
+                <a href="#" class="hover:text-blue-400 transition"><i class="fa-brands fa-instagram"></i></a>
+                <a href="mailto:yucheng@example.com" class="hover:text-blue-400 transition"><i class="fa-solid fa-envelope"></i></a>
+            </div>
+        </div>
+    </section>
+
+    <!-- 頁腳 -->
+    <footer class="py-10 bg-gray-900 text-gray-500 text-center text-sm border-t border-gray-800">
+        <p>© <span id="year"></span> 林昱誠. All rights reserved.</p>
+    </footer>
+
+    <!-- 開發者設定按鈕 -->
+    <button onclick="toggleAdmin()" class="fixed bottom-6 right-6 w-12 h-12 bg-blue-600 text-white rounded-full shadow-2xl flex items-center justify-center hover:bg-blue-700 z-50 transition-transform active:scale-95">
+        <i class="fa-solid fa-gear text-xl"></i>
+    </button>
+
+    <!-- 開發者控制面板 -->
+    <div id="adminPanel" class="admin-panel fixed top-0 right-0 w-full md:w-96 h-full bg-white shadow-2xl z-50 overflow-y-auto p-6">
+        <div class="flex justify-between items-center mb-8">
+            <h2 class="text-2xl font-bold">開發者設定</h2>
+            <button onclick="toggleAdmin()" class="text-gray-400 hover:text-gray-600"><i class="fa-solid fa-xmark text-2xl"></i></button>
+        </div>
+
+        <div id="auth-section">
+            <p class="mb-4 text-sm text-gray-500">請輸入開發者密碼以進行修改（預設：1234）</p>
+            <input type="password" id="admin-pass" class="w-full border p-2 rounded mb-4 focus:ring-2 focus:ring-blue-500 outline-none" placeholder="密碼">
+            <button onclick="verifyAdmin()" class="w-full bg-blue-600 text-white py-2 rounded font-bold">進入設定</button>
+        </div>
+
+        <div id="settings-form" class="hidden space-y-6 pb-20">
+            <div>
+                <label class="block text-sm font-bold mb-1">網站品牌名稱</label>
+                <input type="text" id="input-brand" class="w-full border p-2 rounded">
+            </div>
+            <div>
+                <label class="block text-sm font-bold mb-1">大名</label>
+                <input type="text" id="input-name" class="w-full border p-2 rounded">
+            </div>
+            <div>
+                <label class="block text-sm font-bold mb-1">專業頭銜</label>
+                <input type="text" id="input-title" class="w-full border p-2 rounded">
+            </div>
+            <div>
+                <label class="block text-sm font-bold mb-1">個人大頭照連結 (URL)</label>
+                <input type="text" id="input-avatar" class="w-full border p-2 rounded">
+            </div>
+            <div>
+                <label class="block text-sm font-bold mb-1">關於我內容</label>
+                <textarea id="input-about" rows="4" class="w-full border p-2 rounded"></textarea>
+            </div>
+            <div>
+                <label class="block text-sm font-bold mb-1">修改密碼</label>
+                <input type="text" id="input-new-pass" class="w-full border p-2 rounded" placeholder="若需修改密碼請輸入">
+            </div>
+            
+            <hr>
+            
+            <button onclick="saveSettings()" class="w-full bg-green-600 text-white py-3 rounded-xl font-bold hover:bg-green-700 transition">儲存所有變更</button>
+            <p class="text-xs text-center text-gray-400">變更將儲存於本地瀏覽器中</p>
+        </div>
+    </div>
+
+    <script>
+        // 初始化資料
+        const defaultData = {
+            brand: '林昱誠',
+            name: '林昱誠',
+            title: '網頁開發者 / 數位創作者 / 終身學習者',
+            avatar: 'https://ui-avatars.com/api/?name=昱誠&background=0D8ABC&color=fff&size=256',
+            about: '你好！我是林昱誠。我熱衷於透過程式碼解決問題，並致力於打造美觀且實用的數位體驗。我喜歡挑戰新技術，並將想法轉化為現實。',
+            password: '1234'
+        };
+
+        let siteData = JSON.parse(localStorage.getItem('yucheng_personal_data')) || defaultData;
+
+        // 頁面加載時渲染資料
+        function renderData() {
+            document.getElementById('display-brand').innerText = siteData.brand;
+            document.getElementById('display-name').innerText = siteData.name;
+            document.getElementById('display-title').innerText = siteData.title;
+            document.getElementById('display-avatar').src = siteData.avatar;
+            document.getElementById('display-about').innerText = siteData.about;
+            document.getElementById('year').innerText = new Date().getFullYear();
+            
+            // 同步表單
+            document.getElementById('input-brand').value = siteData.brand;
+            document.getElementById('input-name').value = siteData.name;
+            document.getElementById('input-title').value = siteData.title;
+            document.getElementById('input-avatar').value = siteData.avatar;
+            document.getElementById('input-about').value = siteData.about;
+        }
+
+        // 開關面板
+        function toggleAdmin() {
+            const panel = document.getElementById('adminPanel');
+            panel.classList.toggle('open');
+            // 每次關閉重設認證狀態
+            if(!panel.classList.contains('open')) {
+                document.getElementById('auth-section').classList.remove('hidden');
+                document.getElementById('settings-form').classList.add('hidden');
+                document.getElementById('admin-pass').value = '';
+            }
+        }
+
+        // 驗證
+        function verifyAdmin() {
+            const pass = document.getElementById('admin-pass').value;
+            if(pass === siteData.password) {
+                document.getElementById('auth-section').classList.add('hidden');
+                document.getElementById('settings-form').classList.remove('hidden');
+            } else {
+                alert('密碼錯誤！');
+            }
+        }
+
+        // 儲存
+        function saveSettings() {
+            siteData.brand = document.getElementById('input-brand').value;
+            siteData.name = document.getElementById('input-name').value;
+            siteData.title = document.getElementById('input-title').value;
+            siteData.avatar = document.getElementById('input-avatar').value;
+            siteData.about = document.getElementById('input-about').value;
+            
+            const newPass = document.getElementById('input-new-pass').value;
+            if(newPass.trim() !== "") {
+                siteData.password = newPass;
+            }
+
+            localStorage.setItem('yucheng_personal_data', JSON.stringify(siteData));
+            renderData();
+            alert('變更已成功儲存！');
+            toggleAdmin();
+        }
+
+        // 初次渲染
+        window.onload = renderData;
+    </script>
+</body>
+</html>
